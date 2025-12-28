@@ -1,0 +1,87 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "This Proxmox VE server is already configured",
+      "reauth_successful": "Reauthentication was successful"
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to the Proxmox VE server",
+      "invalid_auth": "Invalid authentication credentials",
+      "ssl_error": "SSL certificate verification failed. Try disabling SSL verification or fix your certificate.",
+      "unknown": "An unexpected error occurred"
+    },
+    "step": {
+      "reauth_confirm": {
+        "data": {
+          "password": "Password",
+          "username": "Username"
+        },
+        "data_description": {
+          "password": "New password for authentication",
+          "username": "Username for authentication (without realm suffix)"
+        },
+        "description": "Please enter updated credentials for {host}",
+        "title": "Reauthenticate with Proxmox VE"
+      },
+      "selection": {
+        "data": {
+          "containers": "Containers",
+          "vms": "Virtual machines"
+        },
+        "data_description": {
+          "containers": "Select which LXC containers to monitor",
+          "vms": "Select which virtual machines to monitor"
+        },
+        "description": "Select which VMs and containers to monitor on nodes: {nodes}",
+        "title": "Select VMs and containers"
+      },
+      "user": {
+        "data": {
+          "host": "Host",
+          "password": "Password",
+          "port": "Port",
+          "realm": "Realm",
+          "username": "Username",
+          "verify_ssl": "Verify SSL certificate"
+        },
+        "data_description": {
+          "host": "Hostname or IP address of the Proxmox VE server",
+          "password": "Password for authentication",
+          "port": "Port number for the Proxmox VE API (default: 8006)",
+          "realm": "Authentication realm (e.g., pam, pve)",
+          "username": "Username for authentication (without realm suffix)",
+          "verify_ssl": "Enable to verify the SSL certificate of the server"
+        },
+        "description": "Set up a connection to your Proxmox VE server.",
+        "title": "Connect to Proxmox VE"
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "running": {
+        "name": "Running"
+      }
+    }
+  },
+  "options": {
+    "abort": {
+      "cannot_connect": "Failed to connect to the Proxmox VE server",
+      "no_vms_containers": "No VMs or containers found on the Proxmox VE server"
+    },
+    "step": {
+      "init": {
+        "data": {
+          "containers": "Containers",
+          "vms": "Virtual machines"
+        },
+        "data_description": {
+          "containers": "Select which LXC containers to monitor",
+          "vms": "Select which virtual machines to monitor"
+        },
+        "description": "Select which VMs and containers to monitor on nodes: {nodes}",
+        "title": "Select VMs and containers"
+      }
+    }
+  }
+}

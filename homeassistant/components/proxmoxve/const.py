@@ -1,22 +1,29 @@
-"""Constants for ProxmoxVE."""
+"""Constants for Proxmox VE."""
+
+from __future__ import annotations
 
 import logging
+from typing import Final
 
-DOMAIN = "proxmoxve"
-PROXMOX_CLIENTS = "proxmox_clients"
-CONF_REALM = "realm"
-CONF_NODE = "node"
-CONF_NODES = "nodes"
-CONF_VMS = "vms"
-CONF_CONTAINERS = "containers"
+DOMAIN: Final = "proxmoxve"
 
-COORDINATORS = "coordinators"
+LOGGER = logging.getLogger(__package__)
 
-DEFAULT_PORT = 8006
-DEFAULT_REALM = "pam"
-DEFAULT_VERIFY_SSL = True
-TYPE_VM = 0
-TYPE_CONTAINER = 1
-UPDATE_INTERVAL = 60
+# Configuration keys
+CONF_REALM: Final = "realm"
+CONF_NODE: Final = "node"
+CONF_NODES: Final = "nodes"
+CONF_VMS: Final = "vms"
+CONF_CONTAINERS: Final = "containers"
 
-_LOGGER = logging.getLogger(__package__)
+# Defaults
+DEFAULT_PORT: Final = 8006
+DEFAULT_REALM: Final = "pam"
+DEFAULT_VERIFY_SSL: Final = True
+
+# Types
+TYPE_VM: Final = 0
+TYPE_CONTAINER: Final = 1
+
+# Update interval in seconds
+UPDATE_INTERVAL: Final = 60
